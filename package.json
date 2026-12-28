@@ -1,0 +1,32 @@
+{
+  "name": "nexoraflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NexoraFlow - AI-powered WhatsApp CRM, customer engagement and revenue automation platform.",
+  "author": "Muhammad Hamid",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @nexoraflow/shared && npm run build -w @nexoraflow/database && npm run build -w @nexoraflow/api && npm run build -w @nexoraflow/web",
+    "build:web": "npm run build -w @nexoraflow/web",
+    "dev": "npm run dev -w @nexoraflow/web",
+    "dev:api": "npm run dev -w @nexoraflow/api",
+    "start": "npm run start -w @nexoraflow/web",
+    "start:api": "npm run start -w @nexoraflow/api",
+    "lint": "npm run lint -w @nexoraflow/web",
+    "typecheck": "npm run build -w @nexoraflow/shared && npm run build -w @nexoraflow/database && npm run typecheck -w @nexoraflow/api && npm run typecheck -w @nexoraflow/web",
+    "test": "npm run test -w @nexoraflow/api",
+    "db:generate": "npm run db:generate -w @nexoraflow/database",
+    "db:push": "npm run db:push -w @nexoraflow/database",
+    "db:migrate": "npm run db:migrate -w @nexoraflow/database",
+    "db:seed": "npm run db:seed -w @nexoraflow/database"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "devDependencies": {
+    "effect": "^4.1.7"
+  }
+}

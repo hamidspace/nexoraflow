@@ -1,0 +1,53 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# builds
+.next/
+out/
+dist/
+build/
+.turbo/
+coverage/
+
+# environment / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# database
+*.db
+*.db-journal
+prisma/dev.db
+prisma/migrations/dev/
+
+# generated
+apps/web/prisma/generated/
+*.tsbuildinfo
+next-env.d.ts
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# legacy reference material (never publish)
+_reference/
+WaDesk SaaS v1.9.rar
+Pormpt.txt
+Research.txt
+image.jpg
